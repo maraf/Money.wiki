@@ -1,9 +1,9 @@
-> These notes are related to Blazor-v0.2.0
+## Blazor-v0.2.0
 
 1) Build `Money.UI.Backend` using `dotnet publish -c Release -r linux-arm`.
 2) Move content from `bin\Release\netcoreapp2.0\linux-arm\publish\Money.UI.Blazor` (as `dist` folder) to `publish` folder and delete (empty) `Money.UI.Blazor` folder.
 
-> These notes are related to Blazor-v0.1.0
+## Blazor-v0.1.0
 
 1) Build `Money.UI.Backend` using `dotnet publish -c Release -r linux-arm`.
 2) Copy custom build of `Microsoft.AspNetCore.Blazor.Server` (fixing linux path).
