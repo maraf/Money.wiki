@@ -1,3 +1,5 @@
+These are steps to build and deploy Money-Blazor web application to Raspeberry PI.
+
 ## Blazor-v0.2.0
 
 1) Build `Money.UI.Backend` using `dotnet publish -c Release -r linux-arm`.
