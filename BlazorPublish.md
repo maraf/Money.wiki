@@ -3,7 +3,6 @@ These are steps to build and deploy Money-Blazor web application to Raspeberry P
 ## Blazor-v0.6.0
 
 1) Build `Money.UI.Backend` using `dotnet publish -c Release -r linux-arm`.
-2) Copy `libe_sqlite3.so` (from package `SQLitePCLRaw.bundle_green`).
 
 ## Blazor-v0.4.0
 
